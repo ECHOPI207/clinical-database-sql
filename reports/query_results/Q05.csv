@@ -1,0 +1,17 @@
+year,rnk,snomed_ct_code,description,new_diagnoses
+2015,1,444814009,Viral sinusitis (disorder),101
+2015,2,195662009,Acute viral pharyngitis (disorder),70
+2015,3,10509002,Acute bronchitis (disorder),51
+2016,1,444814009,Viral sinusitis (disorder),112
+2016,2,195662009,Acute viral pharyngitis (disorder),57
+2016,3,10509002,Acute bronchitis (disorder),53
+2016,3,72892002,Normal pregnancy,53
+2017,1,444814009,Viral sinusitis (disorder),129
+2017,2,195662009,Acute viral pharyngitis (disorder),57
+2017,3,10509002,Acute bronchitis (disorder),56
+2018,1,444814009,Viral sinusitis (disorder),101
+2018,2,195662009,Acute viral pharyngitis (disorder),61
+2018,3,10509002,Acute bronchitis (disorder),47
+2019,1,444814009,Viral sinusitis (disorder),93
+2019,2,10509002,Acute bronchitis (disorder),49
+2019,3,72892002,Normal pregnancy,42

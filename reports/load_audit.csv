@@ -1,0 +1,10 @@
+table_name,rows_staged,rows_loaded,rows_rejected
+organizations,1119,1119,0
+providers,5855,5855,0
+payers,10,10,0
+patients,1171,1171,0
+encounters,53346,53346,0
+conditions,8376,8376,0
+observations,299697,299255,442
+medications,42989,42984,5
+procedures,34981,34981,0

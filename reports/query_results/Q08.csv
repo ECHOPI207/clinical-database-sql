@@ -1,0 +1,4 @@
+active_medication_band,patients,pct_of_living_patients
+>=5 (polypharmacy),55,5.5
+2-4,299,29.9
+1,246,24.6

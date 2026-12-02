@@ -1,0 +1,3 @@
+check,result
+PRAGMA foreign_key_check (violations),0
+PRAGMA integrity_check,ok

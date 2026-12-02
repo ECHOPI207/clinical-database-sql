@@ -1,0 +1,9 @@
+{
+"match": true,
+"python_index_stays": 1102,
+"python_readmissions_30d": 373,
+"retrieved_at": {"user_local": "2026-12-02T18:46:15.884+02:00", "user_timezone": "Africa/Cairo", "utc": "2026-12-02T16:46:15.884Z"},
+"sql_index_stays": 1102,
+"sql_readmissions_30d": 373,
+"view_rows": {"vw_encounter_facts": 53346, "vw_inpatient_stays": 1838, "vw_patient_summary": 1171}
+}

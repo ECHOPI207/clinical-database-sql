@@ -1,0 +1,7 @@
+encounter_class,encounters,avg_los_days,avg_los_days_le_30,encounters_over_30_days,min_los_days,max_los_days
+outpatient,5425,1.89,0.017,16,0.01,2016.0
+inpatient,1105,1.114,1.048,1,1.0,74.17
+ambulatory,11404,0.481,0.104,45,0.01,2567.0
+emergency,1383,0.057,0.057,0,0.042,0.22
+wellness,8786,0.015,0.015,0,0.01,0.05
+urgentcare,1458,0.01,0.01,0,0.01,0.01

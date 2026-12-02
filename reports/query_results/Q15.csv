@@ -1,0 +1,11 @@
+snomed_ct_code,description,procedures,patients,avg_cost_usd
+703423002,Combined chemotherapy and radiation therapy (procedure),572,15,14291.91
+16335031000119103,High resolution computed tomography of chest without contrast (procedure),328,8,516.65
+398171003,Hearing examination (procedure),328,8,516.65
+71651007,Mammography (procedure),135,18,516.65
+35025007,Manual pelvic examination (procedure),119,15,516.65
+90226004,Cytopathology procedure  preparation of smear  genital source,119,15,2472.47
+33195004,Teleradiotherapy procedure (procedure),102,3,516.65
+367336001,Chemotherapy (procedure),88,8,516.65
+65546002,Extraction of wisdom tooth,87,20,14375.07
+399208008,Plain chest X-ray (procedure),61,51,9458.65

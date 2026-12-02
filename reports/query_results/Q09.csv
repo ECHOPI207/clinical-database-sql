@@ -1,0 +1,11 @@
+rxnorm_code,description,patients,dispenses,total_cost_usd,payer_covered_pct
+313782,Acetaminophen 325 MG Oral Tablet,487,700,4544.0,0.0
+849574,Naproxen sodium 220 MG Oral Tablet,239,18676,239324.0,0.0
+562251,Amoxicillin 250 MG / Clavulanate 125 MG Oral Tablet,230,286,16646.0,0.0
+310965,Ibuprofen 200 MG Oral Tablet,174,234,4328.0,0.1
+314231,Simvastatin 10 MG Oral Tablet,136,50821,13390825.0,1.9
+1043400,Acetaminophen 21.7 MG/ML / Dextromethorphan Hydrobromide 1 MG/ML / doxylamine succinate 0.417 MG/ML Oral Solution,123,126,1053.0,0.0
+310798,Hydrochlorothiazide 25 MG Oral Tablet,121,36747,9682467.0,3.3
+313820,Acetaminophen 160 MG Chewable Tablet,113,163,842.0,0.0
+1870230,NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector,107,20488,7109760.0,0.0
+1000126,1 ML medroxyprogesterone acetate 150 MG/ML Injection,103,1425,412730.0,2.0

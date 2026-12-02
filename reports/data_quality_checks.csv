@@ -1,0 +1,35 @@
+category,table_name,detail,failing_rows
+duplicate id,patients,Id,0
+duplicate id,encounters,Id,0
+duplicate id,providers,Id,0
+duplicate id,organizations,Id,0
+duplicate id,payers,Id,0
+duplicate row,observations,exact duplicate rows (all columns),442
+duplicate row,conditions,exact duplicate rows (all columns),0
+orphan FK,encounters,PATIENT not in patients,0
+orphan FK,encounters,PROVIDER not in providers,0
+orphan FK,encounters,ORGANIZATION not in organizations,0
+orphan FK,encounters,PAYER not in payers,0
+orphan FK,providers,ORGANIZATION not in organizations,0
+orphan FK,conditions,ENCOUNTER not in encounters,0
+orphan FK,observations,ENCOUNTER (non-null) not in encounters,0
+orphan FK,medications,ENCOUNTER not in encounters,0
+orphan FK,procedures,ENCOUNTER not in encounters,0
+impossible date,patients,DEATHDATE before BIRTHDATE,0
+impossible date,patients,BIRTHDATE after last encounter in file,0
+impossible date,encounters,STOP before START,0
+impossible date,encounters,START before patient BIRTHDATE,0
+impossible date,encounters,START after patient DEATHDATE,9
+impossible date,conditions,STOP before START,0
+impossible date,medications,STOP before START,5
+missing field,patients,BIRTHDATE or GENDER null,0
+missing field,encounters,"PATIENT, START, CLASS or PAYER null",0
+missing field,encounters,STOP null (open encounter),0
+missing field,observations,VALUE null,0
+missing field,observations,ENCOUNTER null (allowed; reported),30363
+invalid value,encounters,PAYER_COVERAGE > TOTAL_CLAIM_COST,0
+invalid value,observations,TYPE=numeric but VALUE not a number,0
+terminology,observations,CODE not in LOINC format (SNOMED CT or Synthea-local),30364
+terminology,observations,LOINC code with >1 description (codes),5
+terminology,medications,RxNorm code with >1 description (codes),3
+terminology,conditions+procedures+encounters,SNOMED CT code with >1 description (codes),9
