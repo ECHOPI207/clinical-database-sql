@@ -1,5 +1,7 @@
 # Clinical Database & SQL Analytics
 
+[![CI](https://github.com/ECHOPI207/clinical-database-sql/actions/workflows/ci.yml/badge.svg)](https://github.com/ECHOPI207/clinical-database-sql/actions/workflows/ci.yml)
+
 A normalized clinical database over 299k coded observations, with every headline number cross-checked in SQL and Python.
 
 ## What it does
