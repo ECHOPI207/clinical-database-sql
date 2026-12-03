@@ -1,11 +1,15 @@
-"""Paths for Project 3. Raw Synthea CSVs are shared with Project 2."""
+"""Paths for the clinical database project. Raw Synthea CSVs are downloaded by src/download_data.py."""
 
+import os
 from pathlib import Path
 
 PROJECT_DIR = Path(__file__).resolve().parents[1]
 REPO_DIR = PROJECT_DIR.parent
-RAW_DIR = REPO_DIR / "02-hospital-kpi-dashboard" / "data" / "raw"
-P2_DOWNLOAD_SCRIPT = REPO_DIR / "02-hospital-kpi-dashboard" / "src" / "download_data.py"
+RAW_DIR = Path(os.environ.get("P7_RAW_DIR", PROJECT_DIR / "data" / "raw"))
+DOWNLOAD_SCRIPT = PROJECT_DIR / "src" / "download_data.py"
+KPI_RESULTS = Path(os.environ.get(
+    "P10_KPI_RESULTS",
+    PROJECT_DIR.parent / "hospital-kpi-dashboard" / "reports" / "kpi_results.json"))
 SQL_DIR = PROJECT_DIR / "sql"
 DB_PATH = PROJECT_DIR / "data" / "processed" / "clinical.db"
 REPORTS_DIR = PROJECT_DIR / "reports"

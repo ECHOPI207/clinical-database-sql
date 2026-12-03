@@ -13,6 +13,8 @@ Builds a SQLite clinical database from a Synthea export (patients, encounters, c
 - Deterministic rebuild: `src/build_db.py` regenerates the database from the raw export.
 
 ## Reproduce
+
+The schema figure needs the Graphviz `dot` program (`apt install graphviz` / `brew install graphviz`); no Python package is required for it.
 ```bash
 pip install -r requirements.txt
 # place the Synthea CSV export in data/raw/ (see README in data/)

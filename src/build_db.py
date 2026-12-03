@@ -21,7 +21,7 @@ import sys
 
 import pandas as pd
 
-from config import DB_PATH, RAW_DIR, REPORTS_DIR, SQL_DIR, P2_DOWNLOAD_SCRIPT
+from config import DB_PATH, RAW_DIR, REPORTS_DIR, SQL_DIR, DOWNLOAD_SCRIPT
 
 SOURCE_TABLES = ("organizations", "providers", "payers", "patients", "encounters",
                  "conditions", "observations", "medications", "procedures")
@@ -30,7 +30,7 @@ SOURCE_TABLES = ("organizations", "providers", "payers", "patients", "encounters
 def ensure_raw_data() -> None:
     """Download the Synthea CSVs via Project 2's script if they are missing."""
     if not all((RAW_DIR / f"{t}.csv").exists() for t in SOURCE_TABLES):
-        subprocess.run([sys.executable, str(P2_DOWNLOAD_SCRIPT)], check=True)
+        subprocess.run([sys.executable, str(DOWNLOAD_SCRIPT)], check=True)
 
 
 def run_sql_file(con: sqlite3.Connection, name: str) -> None:

@@ -11,10 +11,10 @@ import sqlite3
 
 import benchmark_index
 import build_db
+import make_erd
 import run_analytics
-from config import DB_PATH, REPO_DIR, REPORTS_DIR
+from config import DB_PATH, KPI_RESULTS, REPORTS_DIR
 
-P2_RESULTS = REPO_DIR / "02-hospital-kpi-dashboard" / "reports" / "kpi_results.json"
 
 VIEW_CHECK_SQL = """
 SELECT SUM(readmit_eligible) AS index_stays,
@@ -32,16 +32,21 @@ def cross_check_views() -> dict:
                    for name in ("vw_encounter_facts", "vw_inpatient_stays", "vw_patient_summary")}
     con.close()
     result = {"sql_index_stays": stays, "sql_readmissions_30d": readmits, "view_rows": view_counts}
-    if P2_RESULTS.exists():
-        p2 = json.loads(P2_RESULTS.read_text())
+    if KPI_RESULTS.exists():
+        p2 = json.loads(KPI_RESULTS.read_text())
         result["python_index_stays"] = p2["index_stays"]
         result["python_readmissions_30d"] = p2["readmissions_30d"]
         result["match"] = (stays, readmits) == (p2["index_stays"], p2["readmissions_30d"])
+    else:
+        print("Cross-check skipped: clone hospital-kpi-dashboard next to this repo "
+              "and run it, or set P10_KPI_RESULTS")
+        result["cross_check"] = "skipped (KPI results not found)"
     return result
 
 
 def main() -> None:
     build_db.main()
+    make_erd.main()
     run_analytics.main()
     benchmark_index.main()
     check = cross_check_views()
