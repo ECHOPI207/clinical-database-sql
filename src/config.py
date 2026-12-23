@@ -7,6 +7,9 @@ PROJECT_DIR = Path(__file__).resolve().parents[1]
 REPO_DIR = PROJECT_DIR.parent
 RAW_DIR = Path(os.environ.get("P7_RAW_DIR", PROJECT_DIR / "data" / "raw"))
 DOWNLOAD_SCRIPT = PROJECT_DIR / "src" / "download_data.py"
+# Optional. The cross-check no longer depends on this file: src/python_kpis.py
+# recomputes the KPI in this repository. When the dashboard project happens to be
+# on the same disk, its numbers are reported alongside as a third opinion.
 KPI_RESULTS = Path(os.environ.get(
     "P10_KPI_RESULTS",
     PROJECT_DIR.parent / "hospital-kpi-dashboard" / "reports" / "kpi_results.json"))

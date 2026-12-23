@@ -13,9 +13,12 @@ jobs:
           python -m pip install --upgrade pip
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
           pip install pytest
-      - name: Download data if a fetch script exists
+      - name: Download data
+        # No `|| true`: a download that fails must fail the run. With it, CI went
+        # green while testing only the files already committed, so nothing was
+        # recomputed and the badge said more than it had checked.
         run: |
-          if [ -f src/download_data.py ]; then python src/download_data.py || true; fi
-          if [ -f download_data.py ]; then python download_data.py || true; fi
+          if [ -f src/download_data.py ]; then python src/download_data.py; fi
+          if [ -f download_data.py ]; then python download_data.py; fi
       - name: Run tests
         run: python -m pytest tests/ -q
