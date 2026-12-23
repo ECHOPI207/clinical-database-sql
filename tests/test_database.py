@@ -7,9 +7,16 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 
 def test_cross_check_exact():
+    """The SQL and pandas sides must agree, by value and not by substring.
+
+    This used to search the serialised JSON for "1102" and "373", which passes
+    whenever those digits appear anywhere in the file, including in view_rows,
+    and never looked at the match flag.
+    """
     cc = json.loads((ROOT / "reports/cross_check.json").read_text())
-    vals = json.dumps(cc)
-    assert "1102" in vals and "373" in vals
+    assert cc["sql_index_stays"] == cc["python_index_stays"] == 1102
+    assert cc["sql_readmissions_30d"] == cc["python_readmissions_30d"] == 373
+    assert cc["match"] is True
 
 def test_load_audit_ledger_balances():
     la = pd.read_csv(ROOT / "reports/load_audit.csv")
